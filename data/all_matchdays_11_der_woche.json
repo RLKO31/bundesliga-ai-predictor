@@ -1312,5 +1312,151 @@
         "highlight": "Starter (75 Min.), Tor (35') + Vorlage beim 5:2-Torfestival gegen Augsburg"
       }
     ]
+  },
+  "10": {
+    "matchday": 10,
+    "title": "10. Spieltag (2026/2027)",
+    "formation": "4-3-3",
+    "mvp": "Afonso Moreira (Bayer 04 Leverkusen)",
+    "mvp_reason": "⭐ DOPPELPACK (14', 47') + 1 VORLAGE beim 4:0-Gala-Auftritt gegen den SC Paderborn 07 (TIP: 2.55, TDI: 3.40, xWAR: +0.95)",
+    "coach": "Daniel Thioune (SV Werder Bremen)",
+    "jokers": [
+      {
+        "rank": 1,
+        "name": "Rocco Reitz",
+        "club": "RB Leipzig",
+        "min_in": "Eingewechselt (69')",
+        "stat": "Tor in 76. Min. (7 Min. nach Einwechslung) | TIP: 1.35",
+        "highlight": "Eiskalter Joker an der Alten Försterei: Trifft nur sieben Minuten nach seiner Einwechslung zum 4:1 beim 5:1-Auswärtssieg bei Union Berlin!"
+      },
+      {
+        "rank": 2,
+        "name": "Ransford-Yeboah Königsdörffer",
+        "club": "1. FSV Mainz 05",
+        "min_in": "Eingewechselt (46')",
+        "stat": "Tor in 51. Min. (5 Min. nach Einwechslung) | TIP: 1.25",
+        "highlight": "Sofortiger Impuls nach der Pause: Verkürzt nur fünf Minuten nach Einwechslung mit trockenem Abschluss ins lange Eck gegen Augsburg!"
+      },
+      {
+        "rank": 3,
+        "name": "Christopher Nkunku",
+        "club": "RB Leipzig",
+        "min_in": "Eingewechselt (61')",
+        "stat": "Tor-Vorlage (72') in 29 Min. | TIP: 1.15",
+        "highlight": "Belebt nach seiner Einwechslung die Leipziger Offensive und serviert das vorentscheidende 3:1 durch Brajan Gruda gegen Union Berlin!"
+      }
+    ],
+    "fixtures_summary": [
+      "FC Bayern München 1:1 1. FC Köln",
+      "Bayer 04 Leverkusen 4:0 SC Paderborn 07",
+      "Eintracht Frankfurt 1:0 TSG Hoffenheim",
+      "1. FC Union Berlin 1:5 RB Leipzig",
+      "Borussia Mönchengladbach 0:1 Borussia Dortmund",
+      "SV 07 Elversberg 0:1 SC Freiburg",
+      "FC Schalke 04 0:0 VfB Stuttgart",
+      "FC Augsburg 3:1 1. FSV Mainz 05",
+      "SV Werder Bremen 4:0 Hamburger SV"
+    ],
+    "lineup": [
+      {
+        "pos": "TW",
+        "name": "Noah Atubolu",
+        "club": "Eintracht Frankfurt",
+        "x": 50,
+        "y": 88,
+        "stat": "GSAE: +1.75 | QRSR: 1.95",
+        "highlight": "Starter (90 Min.), hält Elfmeter von Kramarić (41') & Weiße Weste beim 1:0 gegen Hoffenheim"
+      },
+      {
+        "pos": "RV",
+        "name": "Ridle Baku",
+        "club": "RB Leipzig",
+        "x": 82,
+        "y": 70,
+        "stat": "TIP: 1.25 | DSI: 2.35",
+        "highlight": "Starter (90 Min.), Schlusspunkt zum 5:1 (89') & starke Flankenläufe bei Union Berlin"
+      },
+      {
+        "pos": "IV",
+        "name": "Marco Friedl",
+        "club": "SV Werder Bremen",
+        "x": 60,
+        "y": 74,
+        "stat": "BLS: 2.55 | CDE: 6.80",
+        "highlight": "Starter (90 Min.), Kapitän, Dosenöffner-Tor (55') & Weiße Weste beim 4:0-Nordderby gegen HSV"
+      },
+      {
+        "pos": "IV",
+        "name": "Juma Bah",
+        "club": "FC Augsburg",
+        "x": 40,
+        "y": 74,
+        "stat": "BLS: 2.20 | TIP: 1.15",
+        "highlight": "Starter (90 Min.), Bundesliga-Debüttor zum 2:0 (35') & zweikampfstark beim 3:1 gegen Mainz"
+      },
+      {
+        "pos": "LV",
+        "name": "David Raum",
+        "club": "RB Leipzig",
+        "x": 18,
+        "y": 70,
+        "stat": "TIP: 1.15 | BPS: 1.30",
+        "highlight": "Starter (90 Min.), Tor-Vorlage (76') & 6 Schlüsselpässe beim 5:1-Auswärtssieg bei Union Berlin"
+      },
+      {
+        "pos": "ZM",
+        "name": "Ezequiel Fernández",
+        "club": "Bayer 04 Leverkusen",
+        "x": 35,
+        "y": 50,
+        "stat": "BPS: 1.48 | TIP: 1.35",
+        "highlight": "Starter (90 Min.), Tor zum 4:0 (59') & dominante Spielkontrolle gegen SC Paderborn"
+      },
+      {
+        "pos": "ZM",
+        "name": "Felix Nmecha",
+        "club": "Borussia Dortmund",
+        "x": 50,
+        "y": 38,
+        "stat": "TIP: 1.30 | xWAR: +0.68",
+        "highlight": "Starter (90 Min.), Goldener 1:0-Siegtreffer (80') im Borussen-Duell in Mönchengladbach"
+      },
+      {
+        "pos": "ZM",
+        "name": "Brajan Gruda",
+        "club": "RB Leipzig",
+        "x": 65,
+        "y": 50,
+        "stat": "TIP: 1.55 | TDI: 2.50",
+        "highlight": "Starter (74 Min.), Tor (72') + Vorlage (50') beim 5:1-Auswärtssieg bei Union Berlin"
+      },
+      {
+        "pos": "RA",
+        "name": "Justin Njinmah",
+        "club": "SV Werder Bremen",
+        "x": 80,
+        "y": 20,
+        "stat": "TIP: 2.00 | TDI: 2.95",
+        "highlight": "Starter (90 Min.), Derby-Doppelpack (66', 70') entscheidet das 111. Nordderby gegen den HSV"
+      },
+      {
+        "pos": "MS",
+        "name": "Michael Gregoritsch",
+        "club": "FC Augsburg",
+        "x": 50,
+        "y": 16,
+        "stat": "TIP: 2.00 | TDI: 2.85",
+        "highlight": "Starter (90 Min.), Doppelpack (19', 48') beendet Augsburgs Sieglos-Serie gegen Mainz"
+      },
+      {
+        "pos": "LA",
+        "name": "Afonso Moreira",
+        "club": "Bayer 04 Leverkusen",
+        "x": 20,
+        "y": 20,
+        "stat": "TIP: 2.55 | xWAR: +0.95",
+        "highlight": "⭐ MVP: Starter (90 Min.), Doppelpack (14', 47') + Assist (59') beim 4:0 gegen Paderborn"
+      }
+    ]
   }
 }

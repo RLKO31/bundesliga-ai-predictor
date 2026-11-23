@@ -1009,5 +1009,130 @@
         "is_penalty": false
       }
     ]
+  },
+  "10": {
+    "starters": [
+      {
+        "name": "Noah Atubolu",
+        "club": "Eintracht Frankfurt",
+        "pos": "TW",
+        "minutes": 90,
+        "clean_sheet": true,
+        "penalty_saves": 1
+      },
+      {
+        "name": "Ridle Baku",
+        "club": "RB Leipzig",
+        "pos": "RV",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Marco Friedl",
+        "club": "SV Werder Bremen",
+        "pos": "IV",
+        "minutes": 90,
+        "clean_sheet": true,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Juma Bah",
+        "club": "FC Augsburg",
+        "pos": "IV",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "David Raum",
+        "club": "RB Leipzig",
+        "pos": "LV",
+        "minutes": 90,
+        "assists": 1,
+        "key_passes": 6
+      },
+      {
+        "name": "Ezequiel Fernández",
+        "club": "Bayer 04 Leverkusen",
+        "pos": "ZM",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Felix Nmecha",
+        "club": "Borussia Dortmund",
+        "pos": "ZM",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Brajan Gruda",
+        "club": "RB Leipzig",
+        "pos": "ZM",
+        "minutes": 74,
+        "goals": 1,
+        "assists": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Justin Njinmah",
+        "club": "SV Werder Bremen",
+        "pos": "RA",
+        "minutes": 90,
+        "goals": 2,
+        "is_penalty": false
+      },
+      {
+        "name": "Michael Gregoritsch",
+        "club": "FC Augsburg",
+        "pos": "MS",
+        "minutes": 90,
+        "goals": 2,
+        "is_penalty": false
+      },
+      {
+        "name": "Afonso Moreira",
+        "club": "Bayer 04 Leverkusen",
+        "pos": "LA",
+        "minutes": 90,
+        "goals": 2,
+        "assists": 1,
+        "is_penalty": false
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Rocco Reitz",
+        "club": "RB Leipzig",
+        "sub_minute": 69,
+        "minutes": 21,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Eiskalter Joker an der Alten Försterei: Trifft nur sieben Minuten nach seiner Einwechslung zum 4:1 bei Union Berlin!"
+      },
+      {
+        "name": "Ransford-Yeboah Königsdörffer",
+        "club": "1. FSV Mainz 05",
+        "sub_minute": 46,
+        "minutes": 44,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Sofortiger Impuls nach der Pause: Verkürzt nur fünf Minuten nach Einwechslung gegen Augsburg!"
+      },
+      {
+        "name": "Christopher Nkunku",
+        "club": "RB Leipzig",
+        "sub_minute": 61,
+        "minutes": 29,
+        "goals": 0,
+        "assists": 1,
+        "is_penalty": false,
+        "highlight": "Belebt die Leipziger Offensive und serviert das vorentscheidende 3:1 durch Brajan Gruda!"
+      }
+    ]
   }
 }
