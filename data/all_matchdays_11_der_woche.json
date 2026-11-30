@@ -1458,5 +1458,151 @@
         "highlight": "⭐ MVP: Starter (90 Min.), Doppelpack (14', 47') + Assist (59') beim 4:0 gegen Paderborn"
       }
     ]
+  },
+  "11": {
+    "matchday": 11,
+    "title": "11. Spieltag (2026/2027)",
+    "formation": "4-3-3",
+    "mvp": "Stefano Marino (SC Paderborn 07)",
+    "mvp_reason": "⭐ HATTRICK (39', 45'+4', 57') in nur 59 Einsatzminuten beim historischen 8:1-Kantersieg gegen den FC Schalke 04 (TIP: 3.00, xWAR: +1.10)",
+    "coach": "Ralf Kettemann (SC Paderborn 07)",
+    "jokers": [
+      {
+        "rank": 1,
+        "name": "Phillip Tietz",
+        "club": "1. FSV Mainz 05",
+        "min_in": "Eingewechselt (66')",
+        "stat": "Ausgleichstor in 85. Min. | TIP: 1.35",
+        "highlight": "Leitet mit dem späten 1:1 (85.) die furiose Mainzer Aufholjagd zum 2:1-Heimsieg gegen Union Berlin ein!"
+      },
+      {
+        "rank": 2,
+        "name": "Christoph Baumgartner",
+        "club": "RB Leipzig",
+        "min_in": "Eingewechselt (66')",
+        "stat": "Tor in 93. Min. (Drop-Kick) | TIP: 1.30",
+        "highlight": "Spektakulärer Last-Minute-Joker: Rettet RB Leipzig mit einem Drop-Kick in der 93. Minute das 2:2 in Freiburg!"
+      },
+      {
+        "rank": 3,
+        "name": "Felix Götze",
+        "club": "SC Paderborn 07",
+        "min_in": "Eingewechselt (76')",
+        "stat": "Tor in 96. Min. (14 Min. Einsatzzeit) | TIP: 1.25",
+        "highlight": "Setzt in der 96. Minute nach nur 14 Minuten auf dem Platz den historischen 8:1-Schlusspunkt gegen Ex-Klub Schalke 04!"
+      }
+    ],
+    "fixtures_summary": [
+      "SV Werder Bremen 3:3 Borussia Mönchengladbach",
+      "1. FSV Mainz 05 2:1 1. FC Union Berlin",
+      "Hamburger SV 0:0 FC Bayern München",
+      "1. FC Köln 5:0 SV 07 Elversberg",
+      "SC Paderborn 07 8:1 FC Schalke 04",
+      "VfB Stuttgart 2:2 Eintracht Frankfurt",
+      "SC Freiburg 2:2 RB Leipzig",
+      "TSG Hoffenheim 0:4 FC Augsburg",
+      "Borussia Dortmund 1:2 Bayer 04 Leverkusen"
+    ],
+    "lineup": [
+      {
+        "pos": "TW",
+        "name": "Daniel Heuer Fernandes",
+        "club": "Hamburger SV",
+        "x": 50,
+        "y": 88,
+        "stat": "GSAE: +1.65 | QRSR: 1.90",
+        "highlight": "Starter (90 Min.), Weiße Weste & überragende Paraden beim 0:0 gegen FC Bayern München"
+      },
+      {
+        "pos": "RV",
+        "name": "Jano ter Horst",
+        "club": "SC Paderborn 07",
+        "x": 82,
+        "y": 70,
+        "stat": "TIP: 1.40 | DSI: 2.30",
+        "highlight": "Starter (90 Min.), Führungstor (21') & Offensivdrang beim 8:1 gegen FC Schalke 04"
+      },
+      {
+        "pos": "IV",
+        "name": "Abdulai Juma Bah",
+        "club": "FC Augsburg",
+        "x": 60,
+        "y": 74,
+        "stat": "BLS: 2.50 | CDE: 6.40",
+        "highlight": "Starter (90 Min.), Tor zum 4:0 (45') & Weiße Weste beim Auswärtssieg in Hoffenheim"
+      },
+      {
+        "pos": "IV",
+        "name": "Joël Schmied",
+        "club": "1. FC Köln",
+        "x": 40,
+        "y": 74,
+        "stat": "BLS: 2.35 | CDE: 6.10",
+        "highlight": "Starter (90 Min.), Weiße Weste & makellose Zweikampfbilanz beim 5:0 gegen Elversberg"
+      },
+      {
+        "pos": "LV",
+        "name": "Anthony Caci",
+        "club": "1. FSV Mainz 05",
+        "x": 18,
+        "y": 70,
+        "stat": "TIP: 1.45 | DSI: 2.40",
+        "highlight": "Starter (90 Min.), Siegtor in der 92. Minute dreht die Partie gegen Union Berlin (2:1)"
+      },
+      {
+        "pos": "ZM",
+        "name": "Yannik Keitel",
+        "club": "FC Augsburg",
+        "x": 35,
+        "y": 50,
+        "stat": "BPS: 1.40 | TIP: 1.35",
+        "highlight": "Starter (90 Min.), Dosenöffner-Tor (12') & dominante Zentrumskontrolle beim 4:0 in Hoffenheim"
+      },
+      {
+        "pos": "ZM",
+        "name": "Ezequiel Fernández",
+        "club": "Bayer 04 Leverkusen",
+        "x": 50,
+        "y": 38,
+        "stat": "TIP: 1.42 | BPS: 1.45",
+        "highlight": "Starter (90 Min.), Siegtor zum 2:1 (80') entscheidet das Topspiel bei Borussia Dortmund"
+      },
+      {
+        "pos": "ZM",
+        "name": "Fabian Rieder",
+        "club": "FC Augsburg",
+        "x": 65,
+        "y": 50,
+        "stat": "TIP: 1.45 | BPS: 1.38",
+        "highlight": "Starter (90 Min.), Tor zum 2:0 (23') & taktgeberischer Dreh- und Angelpunkt in Hoffenheim"
+      },
+      {
+        "pos": "RA",
+        "name": "Saïd El Mala",
+        "club": "1. FC Köln",
+        "x": 80,
+        "y": 20,
+        "stat": "TIP: 2.15 | TDI: 3.05",
+        "highlight": "Starter (90 Min.), Doppelpack (16', 68') beim 5:0-Heimfeuerwerk gegen SV 07 Elversberg"
+      },
+      {
+        "pos": "MS",
+        "name": "Stefano Marino",
+        "club": "SC Paderborn 07",
+        "x": 50,
+        "y": 16,
+        "stat": "TIP: 3.00 | xWAR: +1.10",
+        "highlight": "⭐ MVP: Starter (59 Min.), lupenreiner Hattrick (39', 45'+4', 57') beim 8:1 gegen Schalke"
+      },
+      {
+        "pos": "LA",
+        "name": "Marius Bülter",
+        "club": "1. FC Köln",
+        "x": 20,
+        "y": 20,
+        "stat": "TIP: 2.95 | TDI: 3.60",
+        "highlight": "Starter (90 Min.), Hattrick (8', 39', 63') beim 5:0-Triumph über SV 07 Elversberg"
+      }
+    ]
   }
 }

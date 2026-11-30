@@ -1134,5 +1134,143 @@
         "highlight": "Belebt die Leipziger Offensive und serviert das vorentscheidende 3:1 durch Brajan Gruda!"
       }
     ]
+  },
+  "11": {
+    "starters": [
+      {
+        "name": "Daniel Heuer Fernandes",
+        "club": "Hamburger SV",
+        "pos": "TW",
+        "minutes": 90,
+        "clean_sheet": true
+      },
+      {
+        "name": "Jano ter Horst",
+        "club": "SC Paderborn 07",
+        "pos": "RV",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Abdulai Juma Bah",
+        "club": "FC Augsburg",
+        "pos": "IV",
+        "minutes": 90,
+        "clean_sheet": true,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Joël Schmied",
+        "club": "1. FC Köln",
+        "pos": "IV",
+        "minutes": 90,
+        "clean_sheet": true
+      },
+      {
+        "name": "Anthony Caci",
+        "club": "1. FSV Mainz 05",
+        "pos": "LV",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Yannik Keitel",
+        "club": "FC Augsburg",
+        "pos": "ZM",
+        "minutes": 90,
+        "clean_sheet": true,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Ezequiel Fernández",
+        "club": "Bayer 04 Leverkusen",
+        "pos": "ZM",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Fabian Rieder",
+        "club": "FC Augsburg",
+        "pos": "ZM",
+        "minutes": 90,
+        "clean_sheet": true,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Saïd El Mala",
+        "club": "1. FC Köln",
+        "pos": "RA",
+        "minutes": 90,
+        "goals": 2,
+        "is_penalty": false
+      },
+      {
+        "name": "Stefano Marino",
+        "club": "SC Paderborn 07",
+        "pos": "MS",
+        "minutes": 59,
+        "goals": 3,
+        "is_penalty": false
+      },
+      {
+        "name": "Marius Bülter",
+        "club": "1. FC Köln",
+        "pos": "LA",
+        "minutes": 90,
+        "goals": 3,
+        "is_penalty": false
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Phillip Tietz",
+        "club": "1. FSV Mainz 05",
+        "sub_minute": 66,
+        "minutes": 24,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Leitet mit dem späten 1:1 (85.) die furiose Mainzer Aufholjagd zum 2:1-Heimsieg gegen Union Berlin ein!"
+      },
+      {
+        "name": "Christoph Baumgartner",
+        "club": "RB Leipzig",
+        "sub_minute": 66,
+        "minutes": 24,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Spektakulärer Last-Minute-Joker: Rettet RB Leipzig mit einem Drop-Kick in der 93. Minute das 2:2 in Freiburg!"
+      },
+      {
+        "name": "Felix Götze",
+        "club": "SC Paderborn 07",
+        "sub_minute": 76,
+        "minutes": 14,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Setzt in der 96. Minute nach nur 14 Minuten auf dem Platz den historischen 8:1-Schlusspunkt gegen Ex-Klub Schalke 04!"
+      },
+      {
+        "name": "Deniz Zeitler",
+        "club": "SC Paderborn 07",
+        "sub_minute": 59,
+        "minutes": 31,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Gabriel Vidović",
+        "club": "SC Paderborn 07",
+        "sub_minute": 59,
+        "minutes": 31,
+        "goals": 1,
+        "is_penalty": true
+      }
+    ]
   }
 }
