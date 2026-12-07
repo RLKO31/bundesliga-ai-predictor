@@ -1272,5 +1272,138 @@
         "is_penalty": true
       }
     ]
+  },
+  "12": {
+    "starters": [
+      {
+        "name": "Sven Ulreich",
+        "club": "FC Bayern München",
+        "pos": "TW",
+        "minutes": 90,
+        "clean_sheet": true
+      },
+      {
+        "name": "Stefan Posch",
+        "club": "1. FSV Mainz 05",
+        "pos": "RV",
+        "minutes": 90,
+        "assists": 1
+      },
+      {
+        "name": "Jonathan Tah",
+        "club": "FC Bayern München",
+        "pos": "IV",
+        "minutes": 90,
+        "clean_sheet": true
+      },
+      {
+        "name": "Abdulai Juma Bah",
+        "club": "FC Augsburg",
+        "pos": "IV",
+        "minutes": 90,
+        "clean_sheet": true
+      },
+      {
+        "name": "Lasse Günther",
+        "club": "SV 07 Elversberg",
+        "pos": "LV",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Francis Onyeka",
+        "club": "SV 07 Elversberg",
+        "pos": "ZM",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Farès Chaïbi",
+        "club": "Eintracht Frankfurt",
+        "pos": "ZM",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Fábio Vieira",
+        "club": "Hamburger SV",
+        "pos": "ZM",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": true
+      },
+      {
+        "name": "Michael Olise",
+        "club": "FC Bayern München",
+        "pos": "RA",
+        "minutes": 85,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Noel Futkeu",
+        "club": "SV 07 Elversberg",
+        "pos": "MS",
+        "minutes": 90,
+        "goals": 2,
+        "is_penalty": false
+      },
+      {
+        "name": "Maurice Krattenmacher",
+        "club": "SV 07 Elversberg",
+        "pos": "LA",
+        "minutes": 90,
+        "goals": 1,
+        "is_penalty": false
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Patrik Schick",
+        "club": "Bayer 04 Leverkusen",
+        "sub_minute": 56,
+        "minutes": 34,
+        "goals": 3,
+        "is_penalty": true,
+        "highlight": "Jahrhundert-Joker: Dreht nach seiner Einwechslung in der 56. Minute mit einem Hattrick ein 0:1 im Alleingang zum 3:1 gegen Gladbach!"
+      },
+      {
+        "name": "Nicolás Capaldo",
+        "club": "Hamburger SV",
+        "sub_minute": 79,
+        "minutes": 11,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Eiskalter Last-Minute-Joker: Erzielt in der 92. Minute den umjubelten 2:1-Auswärtssieg für den HSV an der Alten Försterei!"
+      },
+      {
+        "name": "Lee Jae-sung",
+        "club": "1. FSV Mainz 05",
+        "sub_minute": 65,
+        "minutes": 25,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Entscheidet nach Einwechslung mit dem 2:1-Führungstreffer in der 82. Minute den 3:1-Auswärtscoup bei RB Leipzig!"
+      },
+      {
+        "name": "Deniz Undav",
+        "club": "VfB Stuttgart",
+        "sub_minute": 56,
+        "minutes": 34,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Dženan Pejčinović",
+        "club": "VfB Stuttgart",
+        "sub_minute": 68,
+        "minutes": 22,
+        "goals": 1,
+        "is_penalty": false
+      }
+    ]
   }
 }

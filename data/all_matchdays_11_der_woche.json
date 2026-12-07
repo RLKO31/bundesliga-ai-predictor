@@ -1604,5 +1604,151 @@
         "highlight": "Starter (90 Min.), Hattrick (8', 39', 63') beim 5:0-Triumph über SV 07 Elversberg"
       }
     ]
+  },
+  "12": {
+    "matchday": 12,
+    "title": "12. Spieltag (2026/2027)",
+    "formation": "4-3-3",
+    "mvp": "Noel Futkeu (SV 07 Elversberg)",
+    "mvp_reason": "⭐ GEBURTSTAGS-DOPPELPACK (19', 41') führt Elversberg zum sensationellen 5:2-Heimsieg gegen den VfB Stuttgart (TIP: 2.25, TDI: 3.15, xWAR: +0.92)",
+    "coach": "Vincent Wagner (SV 07 Elversberg)",
+    "jokers": [
+      {
+        "rank": 1,
+        "name": "Patrik Schick",
+        "club": "Bayer 04 Leverkusen",
+        "min_in": "Eingewechselt (56')",
+        "stat": "Lupenreiner Hattrick (80', 89', 96' FE) | TIP: 2.70",
+        "highlight": "Jahrhundert-Joker: Dreht nach seiner Einwechslung in der 56. Minute mit einem Hattrick ein 0:1 im Alleingang zum 3:1 gegen Gladbach!"
+      },
+      {
+        "rank": 2,
+        "name": "Nicolás Capaldo",
+        "club": "Hamburger SV",
+        "min_in": "Eingewechselt (79')",
+        "stat": "Siegtor in 92. Min. (11 Min. Einsatzzeit) | TIP: 1.35",
+        "highlight": "Eiskalter Last-Minute-Joker: Erzielt in der 92. Minute den umjubelten 2:1-Auswärtssieg für den HSV an der Alten Försterei!"
+      },
+      {
+        "rank": 3,
+        "name": "Lee Jae-sung",
+        "club": "1. FSV Mainz 05",
+        "min_in": "Eingewechselt (65')",
+        "stat": "Siegtor in 82. Min. | TIP: 1.30",
+        "highlight": "Entscheidet nach Einwechslung mit dem 2:1-Führungstreffer in der 82. Minute den 3:1-Auswärtscoup bei RB Leipzig!"
+      }
+    ],
+    "fixtures_summary": [
+      "Bayer 04 Leverkusen 3:1 Borussia Mönchengladbach",
+      "Eintracht Frankfurt 2:1 SV Werder Bremen",
+      "SV 07 Elversberg 5:2 VfB Stuttgart",
+      "FC Augsburg 2:0 1. FC Köln",
+      "FC Schalke 04 0:1 Borussia Dortmund",
+      "FC Bayern München 1:0 SC Paderborn 07",
+      "RB Leipzig 1:3 1. FSV Mainz 05",
+      "SC Freiburg 1:1 TSG Hoffenheim",
+      "1. FC Union Berlin 1:2 Hamburger SV"
+    ],
+    "lineup": [
+      {
+        "pos": "TW",
+        "name": "Sven Ulreich",
+        "club": "FC Bayern München",
+        "x": 50,
+        "y": 88,
+        "stat": "GSAE: +1.60 | QRSR: 1.85",
+        "highlight": "Starter (90 Min.), vertritt Urbig glänzend mit Weißer Weste & starken Paraden beim 1:0 gegen Paderborn"
+      },
+      {
+        "pos": "RV",
+        "name": "Stefan Posch",
+        "club": "1. FSV Mainz 05",
+        "x": 82,
+        "y": 70,
+        "stat": "BLS: 2.40 | DSI: 2.55",
+        "highlight": "Starter (90 Min.), Vorlage zum 1:0 (3') & überragende Abwehrarbeit beim 3:1-Coup in Leipzig"
+      },
+      {
+        "pos": "IV",
+        "name": "Jonathan Tah",
+        "club": "FC Bayern München",
+        "x": 60,
+        "y": 74,
+        "stat": "BLS: 2.38 | CDE: 6.20",
+        "highlight": "Starter (90 Min.), Weiße Weste & 95% Passquote beim 1:0-Arbeitssieg gegen SC Paderborn"
+      },
+      {
+        "pos": "IV",
+        "name": "Abdulai Juma Bah",
+        "club": "FC Augsburg",
+        "x": 40,
+        "y": 74,
+        "stat": "BLS: 2.45 | CDE: 6.30",
+        "highlight": "Starter (90 Min.), Weiße Weste & Lufthoheit beim 2:0-Heimsieg gegen den 1. FC Köln"
+      },
+      {
+        "pos": "LV",
+        "name": "Lasse Günther",
+        "club": "SV 07 Elversberg",
+        "x": 18,
+        "y": 70,
+        "stat": "TIP: 1.45 | DSI: 2.35",
+        "highlight": "Starter (90 Min.), Schlusspunkt zum 5:2 (79') & unermüdlicher Antreiber auf links gegen Stuttgart"
+      },
+      {
+        "pos": "ZM",
+        "name": "Francis Onyeka",
+        "club": "SV 07 Elversberg",
+        "x": 35,
+        "y": 50,
+        "stat": "TIP: 1.45 | BPS: 1.38",
+        "highlight": "Starter (90 Min.), Dosenöffner-Tor zum 1:0 (13') beim 5:2-Spektakel gegen den VfB Stuttgart"
+      },
+      {
+        "pos": "ZM",
+        "name": "Farès Chaïbi",
+        "club": "Eintracht Frankfurt",
+        "x": 50,
+        "y": 38,
+        "stat": "TIP: 1.40 | BPS: 1.32",
+        "highlight": "Starter (90 Min.), Siegtor zum 2:1 (64') dreht das Spiel gegen SV Werder Bremen"
+      },
+      {
+        "pos": "ZM",
+        "name": "Fábio Vieira",
+        "club": "Hamburger SV",
+        "x": 65,
+        "y": 50,
+        "stat": "TIP: 1.25 | BPS: 1.35",
+        "highlight": "Starter (90 Min.), eiskaltes Elfmetertor (17') & Spielmacher beim 2:1-Sieg bei Union Berlin"
+      },
+      {
+        "pos": "RA",
+        "name": "Michael Olise",
+        "club": "FC Bayern München",
+        "x": 80,
+        "y": 20,
+        "stat": "TIP: 1.50 | TDI: 2.45",
+        "highlight": "Starter (85 Min.), goldenes 1:0-Siegtor (11') sichert Bayern drei Punkte gegen Paderborn"
+      },
+      {
+        "pos": "MS",
+        "name": "Noel Futkeu",
+        "club": "SV 07 Elversberg",
+        "x": 50,
+        "y": 16,
+        "stat": "TIP: 2.25 | xWAR: +0.92",
+        "highlight": "⭐ MVP: Starter (90 Min.), Doppelpack (19', 41') an seinem 24. Geburtstag beim 5:2 gegen Stuttgart"
+      },
+      {
+        "pos": "LA",
+        "name": "Maurice Krattenmacher",
+        "club": "SV 07 Elversberg",
+        "x": 20,
+        "y": 20,
+        "stat": "TIP: 1.45 | TDI: 2.30",
+        "highlight": "Starter (90 Min.), Tor zum 4:0 (72') & wirbelnde Dribblings beim 5:2 gegen den VfB Stuttgart"
+      }
+    ]
   }
 }
