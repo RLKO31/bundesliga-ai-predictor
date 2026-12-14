@@ -1750,5 +1750,151 @@
         "highlight": "Starter (90 Min.), Tor zum 4:0 (72') & wirbelnde Dribblings beim 5:2 gegen den VfB Stuttgart"
       }
     ]
+  },
+  "13": {
+    "matchday": 13,
+    "title": "13. Spieltag (2026/2027)",
+    "formation": "4-3-3",
+    "mvp": "Francis Onyeka (SV 07 Elversberg)",
+    "mvp_reason": "⭐ BLITZ-DOPPELPACK (46', 51') aus dem Mittelfeld beim 4:1-Auswärtscoup in Paderborn (TIP: 2.20, BPS: 1.48, xWAR: +0.90)",
+    "coach": "Christian Ilzer (TSG Hoffenheim)",
+    "jokers": [
+      {
+        "rank": 1,
+        "name": "Ragnar Ache",
+        "club": "1. FC Köln",
+        "min_in": "Eingewechselt (63')",
+        "stat": "Tor in 73. Min. (10 Min. nach Einwechslung) | TIP: 1.35",
+        "highlight": "Macht 10 Minuten nach seiner Einwechslung mit dem 4:1 (73') den Deckel auf Kölns Sensationssieg gegen RB Leipzig!"
+      },
+      {
+        "rank": 2,
+        "name": "Malik Tillman",
+        "club": "Bayer 04 Leverkusen",
+        "min_in": "Eingewechselt (84')",
+        "stat": "Tor in 88. Min. (4 Min. nach Einwechslung) | TIP: 1.30",
+        "highlight": "Super-Effizienz im Weserstadion: Trifft nur vier Minuten nach seiner Einwechslung eiskalt zum 3:0-Endstand in Bremen!"
+      },
+      {
+        "rank": 3,
+        "name": "Deniz Zeitler",
+        "club": "SC Paderborn 07",
+        "min_in": "Eingewechselt (65')",
+        "stat": "Tor in 81. Min. | TIP: 1.15",
+        "highlight": "Beweist erneut seine Joker-Qualität und erzielt nach Einwechslung den Paderborner Ehrentreffer gegen Elversberg!"
+      }
+    ],
+    "fixtures_summary": [
+      "VfB Stuttgart 2:1 1. FC Union Berlin",
+      "TSG Hoffenheim 3:1 FC Bayern München",
+      "Hamburger SV 1:3 FC Schalke 04",
+      "Borussia Dortmund 4:2 FC Augsburg",
+      "1. FC Köln 4:1 RB Leipzig",
+      "SC Paderborn 07 1:4 SV 07 Elversberg",
+      "Borussia Mönchengladbach 2:2 Eintracht Frankfurt",
+      "1. FSV Mainz 05 1:4 SC Freiburg",
+      "SV Werder Bremen 0:3 Bayer 04 Leverkusen"
+    ],
+    "lineup": [
+      {
+        "pos": "TW",
+        "name": "Mark Flekken",
+        "club": "Bayer 04 Leverkusen",
+        "x": 50,
+        "y": 88,
+        "stat": "GSAE: +1.65 | QRSR: 1.90",
+        "highlight": "Starter (90 Min.), einzige Weiße Weste des Spieltags beim souveränen 3:0-Auswärtssieg in Bremen"
+      },
+      {
+        "pos": "RV",
+        "name": "Lukas Kübler",
+        "club": "SC Freiburg",
+        "x": 82,
+        "y": 70,
+        "stat": "TIP: 1.25 | DSI: 2.35",
+        "highlight": "Starter (82 Min.), präzise Tor-Vorlage (35') & zweikampfstark beim 4:1 in Mainz"
+      },
+      {
+        "pos": "IV",
+        "name": "Edmond Tapsoba",
+        "club": "Bayer 04 Leverkusen",
+        "x": 60,
+        "y": 74,
+        "stat": "BLS: 2.45 | CDE: 6.40",
+        "highlight": "Starter (90 Min.), Weiße Weste & 95% Passquote beim 3:0-Auswärtssieg bei Werder Bremen"
+      },
+      {
+        "pos": "IV",
+        "name": "Nico Schlotterbeck",
+        "club": "Borussia Dortmund",
+        "x": 40,
+        "y": 74,
+        "stat": "BLS: 2.30 | CDE: 5.90",
+        "highlight": "Starter (90 Min.), Abwehrchef & starke Spieleröffnung beim 4:2-Heimsieg gegen Augsburg"
+      },
+      {
+        "pos": "LV",
+        "name": "Lasse Günther",
+        "club": "SV 07 Elversberg",
+        "x": 18,
+        "y": 70,
+        "stat": "TIP: 1.15 | DSI: 2.25",
+        "highlight": "Starter (87 Min.), starkes Flügelspiel & defensiv souverän beim 4:1-Sieg in Paderborn"
+      },
+      {
+        "pos": "ZM",
+        "name": "Jan-Niklas Beste",
+        "club": "SC Freiburg",
+        "x": 35,
+        "y": 50,
+        "stat": "TIP: 1.85 | BPS: 1.40",
+        "highlight": "Starter (90 Min.), Traum-Freistoßtor (79') + Vorlage (8') beim 4:1 in Mainz"
+      },
+      {
+        "pos": "ZM",
+        "name": "Francis Onyeka",
+        "club": "SV 07 Elversberg",
+        "x": 50,
+        "y": 38,
+        "stat": "TIP: 2.20 | xWAR: +0.90",
+        "highlight": "⭐ MVP: Starter (90 Min.), Blitz-Doppelpack (46', 51') beim 4:1-Auswärtstriumph in Paderborn"
+      },
+      {
+        "pos": "ZM",
+        "name": "Felix Nmecha",
+        "club": "Borussia Dortmund",
+        "x": 65,
+        "y": 50,
+        "stat": "TIP: 1.45 | xWAR: +0.72",
+        "highlight": "Starter (83 Min.), Tor zum 3:0 (36') & laufstarker Motor beim 4:2 gegen Augsburg"
+      },
+      {
+        "pos": "RA",
+        "name": "Mikey Moore",
+        "club": "1. FC Köln",
+        "x": 80,
+        "y": 20,
+        "stat": "TIP: 2.15 | TDI: 3.00",
+        "highlight": "Starter (90 Min.), früher Doppelpack (5', 32') schockt RB Leipzig beim 4:1-Heimsieg"
+      },
+      {
+        "pos": "MS",
+        "name": "Igor Matanović",
+        "club": "SC Freiburg",
+        "x": 50,
+        "y": 16,
+        "stat": "TIP: 2.15 | TDI: 2.95",
+        "highlight": "Starter (72 Min.), Doppelpack (8', 35') dreht die Partie beim 4:1-Sieg in Mainz"
+      },
+      {
+        "pos": "LA",
+        "name": "Adam Hložek",
+        "club": "TSG Hoffenheim",
+        "x": 20,
+        "y": 20,
+        "stat": "TIP: 1.90 | TDI: 2.75",
+        "highlight": "Starter (78 Min.), Doppelpack (19' FE, 65') stürzt den FC Bayern München (3:1)"
+      }
+    ]
   }
 }

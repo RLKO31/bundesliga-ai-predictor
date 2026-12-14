@@ -1405,5 +1405,129 @@
         "is_penalty": false
       }
     ]
+  },
+  "13": {
+    "starters": [
+      {
+        "name": "Mark Flekken",
+        "club": "Bayer 04 Leverkusen",
+        "pos": "TW",
+        "minutes": 90,
+        "clean_sheet": true
+      },
+      {
+        "name": "Lukas Kübler",
+        "club": "SC Freiburg",
+        "pos": "RV",
+        "minutes": 82,
+        "assists": 1
+      },
+      {
+        "name": "Edmond Tapsoba",
+        "club": "Bayer 04 Leverkusen",
+        "pos": "IV",
+        "minutes": 90,
+        "clean_sheet": true
+      },
+      {
+        "name": "Nico Schlotterbeck",
+        "club": "Borussia Dortmund",
+        "pos": "IV",
+        "minutes": 90
+      },
+      {
+        "name": "Lasse Günther",
+        "club": "SV 07 Elversberg",
+        "pos": "LV",
+        "minutes": 87
+      },
+      {
+        "name": "Jan-Niklas Beste",
+        "club": "SC Freiburg",
+        "pos": "ZM",
+        "minutes": 90,
+        "goals": 1,
+        "assists": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Francis Onyeka",
+        "club": "SV 07 Elversberg",
+        "pos": "ZM",
+        "minutes": 90,
+        "goals": 2,
+        "is_penalty": false
+      },
+      {
+        "name": "Felix Nmecha",
+        "club": "Borussia Dortmund",
+        "pos": "ZM",
+        "minutes": 83,
+        "goals": 1,
+        "is_penalty": false
+      },
+      {
+        "name": "Mikey Moore",
+        "club": "1. FC Köln",
+        "pos": "RA",
+        "minutes": 90,
+        "goals": 2,
+        "is_penalty": false
+      },
+      {
+        "name": "Igor Matanović",
+        "club": "SC Freiburg",
+        "pos": "MS",
+        "minutes": 72,
+        "goals": 2,
+        "is_penalty": false
+      },
+      {
+        "name": "Adam Hložek",
+        "club": "TSG Hoffenheim",
+        "pos": "LA",
+        "minutes": 78,
+        "goals": 2,
+        "is_penalty": true
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Ragnar Ache",
+        "club": "1. FC Köln",
+        "sub_minute": 63,
+        "minutes": 27,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Macht 10 Minuten nach seiner Einwechslung mit dem 4:1 (73') den Deckel auf Kölns Sensationssieg gegen RB Leipzig!"
+      },
+      {
+        "name": "Malik Tillman",
+        "club": "Bayer 04 Leverkusen",
+        "sub_minute": 84,
+        "minutes": 6,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Super-Effizienz im Weserstadion: Trifft nur vier Minuten nach seiner Einwechslung eiskalt zum 3:0-Endstand in Bremen!"
+      },
+      {
+        "name": "Deniz Zeitler",
+        "club": "SC Paderborn 07",
+        "sub_minute": 65,
+        "minutes": 25,
+        "goals": 1,
+        "is_penalty": false,
+        "highlight": "Beweist erneut seine Joker-Qualität und erzielt nach Einwechslung den Paderborner Ehrentreffer gegen Elversberg!"
+      },
+      {
+        "name": "Vincenzo Grifo",
+        "club": "SC Freiburg",
+        "sub_minute": 86,
+        "minutes": 4,
+        "goals": 0,
+        "assists": 1,
+        "is_penalty": false
+      }
+    ]
   }
 }
